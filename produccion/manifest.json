@@ -1,5 +1,5 @@
 {
-  "notes": "Padres del AT: Eclesiástico e Isaías",
+  "notes": "Catena Áurea: corrige erratas del original (Él, número, concordancias, tildes)",
   "packs": {
     "autores": {
       "format": 1,
@@ -13,6 +13,13 @@
       "path": "../packs/biblia-fcf774368be41321.json",
       "sha256": "fcf774368be41321b36046b59799dbdb225f5d70d2ad451915b5a404849ab38c",
       "size": 5337991,
+      "version": 2
+    },
+    "catena": {
+      "format": 1,
+      "path": "../packs/catena-ed8c09d601302fc8.json",
+      "sha256": "ed8c09d601302fc8c38070894b337f3a0985df543c50535e88c3f110b6d0bcee",
+      "size": 8030856,
       "version": 2
     },
     "guia": {
@@ -59,7 +66,7 @@
     }
   },
   "priority": "normal",
-  "published": "2026-11-24T01:46:56Z",
-  "release": 12,
+  "published": "2026-12-04T22:09:25Z",
+  "release": 13,
   "schema": 1
 }
