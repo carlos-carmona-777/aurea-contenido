@@ -1,0 +1,612 @@
+{
+ "format": 1,
+ "plans": [
+  {
+   "id": "evangelios40",
+   "cover": "evangelios",
+   "title": "Los Evangelios en 40 días",
+   "shortTitle": "Evangelios en 40 días",
+   "summary": "Mateo, Marcos, Lucas y Juan completos, unos diez minutos al día.",
+   "start": {
+    "on": "demand"
+   },
+   "days": [
+    {
+     "label": "San Mateo 1–4",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "page",
+       "id": "intro",
+       "optional": true,
+       "title": "El Evangelio según San Mateo",
+       "source": "Nota introductoria",
+       "bookIntro": "Matt"
+      },
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 1,
+       "to": 4
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 5–7",
+     "minutes": 10,
+     "steps": [
+      {
+       "type": "page",
+       "id": "intro",
+       "optional": true,
+       "title": "El Sermón de la Montaña",
+       "source": "San Mateo 5–7 · tres Padres de la Catena Áurea",
+       "quotes": [
+        {
+         "citation": "Matt.5.1.17"
+        },
+        {
+         "citation": "Matt.5.1.03"
+        },
+        {
+         "citation": "Matt.5.1.13"
+        }
+       ]
+      },
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 5,
+       "to": 7
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 8–10",
+     "minutes": 10,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 8,
+       "to": 10
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 11–12",
+     "minutes": 7,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 11,
+       "to": 12
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 13–14",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 13,
+       "to": 14
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 15–17",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 15,
+       "to": 17
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 18–20",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 18,
+       "to": 20
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 21–22",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 21,
+       "to": 22
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 23–24",
+     "minutes": 7,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 23,
+       "to": 24
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 25–26",
+     "minutes": 10,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 25,
+       "to": 26
+      }
+     ]
+    },
+    {
+     "label": "San Mateo 27–28",
+     "minutes": 7,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Matt",
+       "from": 27,
+       "to": 28
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 1–3",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "page",
+       "id": "intro",
+       "optional": true,
+       "title": "El Evangelio según San Marcos",
+       "source": "Nota introductoria",
+       "bookIntro": "Mark"
+      },
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 1,
+       "to": 3
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 4–5",
+     "minutes": 7,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 4,
+       "to": 5
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 6–7",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 6,
+       "to": 7
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 8–9",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 8,
+       "to": 9
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 10–11",
+     "minutes": 7,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 10,
+       "to": 11
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 12–13",
+     "minutes": 7,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 12,
+       "to": 13
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 14",
+     "minutes": 6,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 14,
+       "to": 14
+      }
+     ]
+    },
+    {
+     "label": "San Marcos 15–16",
+     "minutes": 5,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Mark",
+       "from": 15,
+       "to": 16
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 1",
+     "minutes": 6,
+     "steps": [
+      {
+       "type": "page",
+       "id": "intro",
+       "optional": true,
+       "title": "El Evangelio según San Lucas",
+       "source": "Nota introductoria",
+       "bookIntro": "Luke"
+      },
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 1,
+       "to": 1
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 2–3",
+     "minutes": 7,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 2,
+       "to": 3
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 4–5",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 4,
+       "to": 5
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 6–7",
+     "minutes": 10,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 6,
+       "to": 7
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 8–9",
+     "minutes": 11,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 8,
+       "to": 9
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 10–11",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 10,
+       "to": 11
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 12–13",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 12,
+       "to": 13
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 14–16",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 14,
+       "to": 16
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 17–18",
+     "minutes": 6,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 17,
+       "to": 18
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 19–20",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 19,
+       "to": 20
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 21–22",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 21,
+       "to": 22
+      }
+     ]
+    },
+    {
+     "label": "San Lucas 23–24",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "Luke",
+       "from": 23,
+       "to": 24
+      }
+     ]
+    },
+    {
+     "label": "San Juan 1–3",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "page",
+       "id": "intro",
+       "optional": true,
+       "title": "El Evangelio según San Juan",
+       "source": "Nota introductoria",
+       "bookIntro": "John"
+      },
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 1,
+       "to": 3
+      }
+     ]
+    },
+    {
+     "label": "San Juan 4–5",
+     "minutes": 9,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 4,
+       "to": 5
+      }
+     ]
+    },
+    {
+     "label": "San Juan 6–7",
+     "minutes": 10,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 6,
+       "to": 7
+      }
+     ]
+    },
+    {
+     "label": "San Juan 8–9",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 8,
+       "to": 9
+      }
+     ]
+    },
+    {
+     "label": "San Juan 10–11",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 10,
+       "to": 11
+      }
+     ]
+    },
+    {
+     "label": "San Juan 12–13",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 12,
+       "to": 13
+      }
+     ]
+    },
+    {
+     "label": "San Juan 14–16",
+     "minutes": 8,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 14,
+       "to": 16
+      }
+     ]
+    },
+    {
+     "label": "San Juan 17–18",
+     "minutes": 6,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 17,
+       "to": 18
+      }
+     ]
+    },
+    {
+     "label": "San Juan 19–21",
+     "minutes": 10,
+     "steps": [
+      {
+       "type": "chapters",
+       "book": "John",
+       "from": 19,
+       "to": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuaresma",
+   "cover": "cuaresma",
+   "title": "Cuaresma con los Padres",
+   "shortTitle": "Cuaresma",
+   "accent": "#5B3A6E",
+   "summary": "El Evangelio de la Misa de cada día y un Padre de la Iglesia que lo comenta, del Miércoles de Ceniza a la Vigilia Pascual.",
+   "start": {
+    "on": "easter",
+    "offset": -46
+   },
+   "length": 46,
+   "season": {
+    "name": "la Cuaresma",
+    "firstDay": "el Miércoles de Ceniza"
+   },
+   "eveNotice": {
+    "title": "Mañana empieza la Cuaresma",
+    "body": "Cuaresma con los Padres: un Evangelio y un Padre de la Iglesia cada día. El día 1 es el Miércoles de Ceniza."
+   },
+   "daily": {
+    "steps": [
+     {
+      "type": "massGospel"
+     },
+     {
+      "type": "father"
+     }
+    ]
+   },
+   "byKey": {
+    "AshWednesday": {
+     "intro": {
+      "title": "Por qué cuarenta días",
+      "source": "Una homilía de San Gregorio Magno y un texto de San Juan Crisóstomo",
+      "quotes": [
+       {
+        "fatherID": "gregoryGreat",
+        "work": "Homilías sobre los Evangelios, 16,5",
+        "text": "El autor de todas las cosas no tomó comida alguna en cuarenta días. Nosotros también mortificamos nuestra carne, cuanto podemos por medio de la abstinencia, en el espacio de cuarenta días. […]\n\nTambién, así como en la ley se nos ordena dar a Dios la décima parte de los frutos, así debemos ofrecerle la décima parte de los días de cada año. Seis semanas transcurren desde el primer domingo de cuaresma, hasta las alegrías del tiempo pascual, cuyos días son cuarenta y dos: de los cuales, quitando los seis domingos de abstinencia, quedan treinta y seis. El año consta de trescientos sesenta y cinco días; y nosotros nos mortificamos en el espacio de treinta y seis días, que constituyen la décima parte del año, que es lo que ofrecemos como décimas al Señor."
+       },
+       {
+        "citation": "Matt.4.1.13"
+       }
+      ]
+     },
+     "father": {
+      "citation": "Matt.6.16.04",
+      "more": [
+       "Matt.6.17.12",
+       "Matt.6.17.04"
+      ]
+     }
+    },
+    "ThursdayAfterAshWednesday": {
+     "father": {
+      "citation": "Luke.9.23.06",
+      "more": [
+       "Luke.9.23.10",
+       "Luke.9.23.13"
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

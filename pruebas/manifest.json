@@ -1,5 +1,5 @@
 {
-  "notes": "Otras apps del mismo desarrollador: La Misa Explicada al final de Hoy",
+  "notes": "Padres del Antiguo Testamento: Lamentaciones, Ezequiel, Baruc y Daniel",
   "packs": {
     "autores": {
       "format": 1,
@@ -13,6 +13,13 @@
       "path": "../packs/biblia-fcf774368be41321.json",
       "sha256": "fcf774368be41321b36046b59799dbdb225f5d70d2ad451915b5a404849ab38c",
       "size": 5337991,
+      "version": 2
+    },
+    "catena": {
+      "format": 1,
+      "path": "../packs/catena-ed8c09d601302fc8.json",
+      "sha256": "ed8c09d601302fc8c38070894b337f3a0985df543c50535e88c3f110b6d0bcee",
+      "size": 8030856,
       "version": 2
     },
     "guia": {
@@ -45,10 +52,17 @@
     },
     "padres": {
       "format": 1,
-      "path": "../packs/padres-85115a670b546286.json",
-      "sha256": "85115a670b54628673450e844189ca93015b3d037dd02d45ae41adc967c2233e",
-      "size": 51870140,
-      "version": 5
+      "path": "../packs/padres-498ae14cac3e6eab.json",
+      "sha256": "498ae14cac3e6eabcb801aaa83df8b34fc4babc6495433845e6de79b203ddb5d",
+      "size": 64175181,
+      "version": 8
+    },
+    "planes": {
+      "format": 1,
+      "path": "../packs/planes-535b1dcf01d83f0c.json",
+      "sha256": "535b1dcf01d83f0c455a9da5de3c199d63603ebc3ab56589e6d43e909c89c916",
+      "size": 11352,
+      "version": 1
     },
     "straubinger": {
       "format": 1,
@@ -59,7 +73,7 @@
     }
   },
   "priority": "normal",
-  "published": "2026-11-24T00:46:36Z",
-  "release": 11,
+  "published": "2026-12-07T00:54:35Z",
+  "release": 15,
   "schema": 1
 }
