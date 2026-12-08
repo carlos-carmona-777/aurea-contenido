@@ -1,5 +1,5 @@
 {
-  "notes": "Lugares paralelos: las citas de las notas de Mons. Straubinger",
+  "notes": "Catecismo de la Iglesia Católica en cada versículo; más lugares paralelos; información del app al día",
   "packs": {
     "autores": {
       "format": 1,
@@ -38,10 +38,10 @@
     },
     "info": {
       "format": 1,
-      "path": "../packs/info-93611bc0399d897d.json",
-      "sha256": "93611bc0399d897d129b0f1d7e61c932bad2e199acc314ca9fbcca45bf1653e4",
-      "size": 4866,
-      "version": 8
+      "path": "../packs/info-b14f833672c941cb.json",
+      "sha256": "b14f833672c941cb3c542d0ebabce44672ac715f3e222f451e40c588b057d665",
+      "size": 5347,
+      "version": 9
     },
     "liturgia": {
       "format": 1,
@@ -73,7 +73,7 @@
     }
   },
   "priority": "normal",
-  "published": "2026-12-08T01:51:13Z",
-  "release": 16,
+  "published": "2026-12-08T19:42:46Z",
+  "release": 17,
   "schema": 1
 }

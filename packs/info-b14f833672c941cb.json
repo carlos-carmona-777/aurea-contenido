@@ -30,6 +30,11 @@
       "text": "Textos de los Padres sobre cada versículo del Antiguo Testamento, de las cartas de los Apóstoles y del Apocalipsis, traducidos desde el latín y el griego. Se amplía libro a libro."
     },
     {
+      "symbol": "text.book.closed",
+      "title": "Catecismo",
+      "text": "Los números del Catecismo de la Iglesia Católica que citan cada versículo, con su texto completo."
+    },
+    {
       "symbol": "person.2",
       "title": "Padres y Doctores",
       "text": "Una ficha para cada autor y una guía que explica quiénes son los Padres, los concilios y los escritores eclesiásticos."
@@ -72,6 +77,13 @@
       "title": "Padres al Antiguo y al Nuevo Testamento",
       "text": "Obras de los Padres en su lengua original (Patrología de Migne, Patristic Text Archive, Corpus Corporum).",
       "license": "Dominio público o licencia abierta (CC BY-SA 4.0 en el Patristic Text Archive y First1KGreek)",
+      "status": null
+    },
+    {
+      "pack": "catecismo",
+      "title": "Catecismo de la Iglesia Católica",
+      "text": "El texto en español publicado en vatican.va. En cada versículo, los números del Catecismo que lo citan.",
+      "license": "© Libreria Editrice Vaticana",
       "status": null
     }
   ],
