@@ -1,5 +1,5 @@
 {
-  "notes": "Padres del Antiguo Testamento: Jeremías y los doce profetas menores",
+  "notes": "Padres del Antiguo Testamento: Lamentaciones, Ezequiel, Baruc y Daniel",
   "packs": {
     "autores": {
       "format": 1,
@@ -52,10 +52,17 @@
     },
     "padres": {
       "format": 1,
-      "path": "../packs/padres-b70578c5e0f48afe.json",
-      "sha256": "b70578c5e0f48afe399694ad59a52ee5a97f5292f7e1a58d5c9768b48a2ef8fb",
-      "size": 60964804,
-      "version": 7
+      "path": "../packs/padres-498ae14cac3e6eab.json",
+      "sha256": "498ae14cac3e6eabcb801aaa83df8b34fc4babc6495433845e6de79b203ddb5d",
+      "size": 64175181,
+      "version": 8
+    },
+    "planes": {
+      "format": 1,
+      "path": "../packs/planes-535b1dcf01d83f0c.json",
+      "sha256": "535b1dcf01d83f0c455a9da5de3c199d63603ebc3ab56589e6d43e909c89c916",
+      "size": 11352,
+      "version": 1
     },
     "straubinger": {
       "format": 1,
@@ -66,7 +73,7 @@
     }
   },
   "priority": "normal",
-  "published": "2026-12-05T14:06:38Z",
-  "release": 14,
+  "published": "2026-12-07T00:54:35Z",
+  "release": 15,
   "schema": 1
 }
