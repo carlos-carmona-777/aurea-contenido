@@ -1,5 +1,5 @@
 {
-  "notes": "Catecismo de la Iglesia Católica en cada versículo; más lugares paralelos; información del app al día",
+  "notes": "Información de la app al día: lugares paralelos, planes de lectura y la nueva página de soporte",
   "packs": {
     "autores": {
       "format": 1,
@@ -38,10 +38,10 @@
     },
     "info": {
       "format": 1,
-      "path": "../packs/info-b14f833672c941cb.json",
-      "sha256": "b14f833672c941cb3c542d0ebabce44672ac715f3e222f451e40c588b057d665",
-      "size": 5347,
-      "version": 9
+      "path": "../packs/info-a64b9bab8ee1cfd0.json",
+      "sha256": "a64b9bab8ee1cfd0a894bbfe239e2b6443280fd5103b961ab190c52765e2bc21",
+      "size": 6321,
+      "version": 10
     },
     "liturgia": {
       "format": 1,
@@ -73,7 +73,7 @@
     }
   },
   "priority": "normal",
-  "published": "2026-12-08T19:42:46Z",
-  "release": 17,
+  "published": "2026-12-14T14:13:30Z",
+  "release": 18,
   "schema": 1
 }
