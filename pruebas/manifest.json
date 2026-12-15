@@ -1,5 +1,5 @@
 {
-  "notes": "Catecismo de la Iglesia Católica en cada versículo; más lugares paralelos; información del app al día",
+  "notes": "Otras apps del mismo desarrollador: se suman SantoCast y Las Respuestas Católicas",
   "packs": {
     "autores": {
       "format": 1,
@@ -38,10 +38,10 @@
     },
     "info": {
       "format": 1,
-      "path": "../packs/info-b14f833672c941cb.json",
-      "sha256": "b14f833672c941cb3c542d0ebabce44672ac715f3e222f451e40c588b057d665",
-      "size": 5347,
-      "version": 9
+      "path": "../packs/info-bd1b7328c05f9fc7.json",
+      "sha256": "bd1b7328c05f9fc749168cfc017672a5d0db289d8344cfec9e0cb0efad1255ad",
+      "size": 7480,
+      "version": 11
     },
     "liturgia": {
       "format": 1,
@@ -73,7 +73,7 @@
     }
   },
   "priority": "normal",
-  "published": "2026-12-08T19:42:46Z",
-  "release": 17,
+  "published": "2026-12-15T14:23:19Z",
+  "release": 19,
   "schema": 1
 }
