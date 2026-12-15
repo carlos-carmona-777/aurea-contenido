@@ -1,5 +1,5 @@
 {
-  "notes": "Información de la app al día: lugares paralelos, planes de lectura y la nueva página de soporte",
+  "notes": "Otras apps del mismo desarrollador: se suman SantoCast y Las Respuestas Católicas",
   "packs": {
     "autores": {
       "format": 1,
@@ -38,10 +38,10 @@
     },
     "info": {
       "format": 1,
-      "path": "../packs/info-a64b9bab8ee1cfd0.json",
-      "sha256": "a64b9bab8ee1cfd0a894bbfe239e2b6443280fd5103b961ab190c52765e2bc21",
-      "size": 6321,
-      "version": 10
+      "path": "../packs/info-bd1b7328c05f9fc7.json",
+      "sha256": "bd1b7328c05f9fc749168cfc017672a5d0db289d8344cfec9e0cb0efad1255ad",
+      "size": 7480,
+      "version": 11
     },
     "liturgia": {
       "format": 1,
@@ -73,7 +73,7 @@
     }
   },
   "priority": "normal",
-  "published": "2026-12-14T14:13:30Z",
-  "release": 18,
+  "published": "2026-12-15T14:23:19Z",
+  "release": 19,
   "schema": 1
 }
